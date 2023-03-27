@@ -6,7 +6,7 @@ Gamification and Learning Motivation
 Performance and Scalability
 Analytics and Reporting  
 
-Initiatives:
+# Initiatives:
 Personalized Learning Paths
 Interactive Learning Modules
 Instructor-Led Training Integration
@@ -14,7 +14,7 @@ Peer-to-Peer Learning and Networking
 Gamified Learning Experience
 User Progress Tracking and Reporting
 
-Epics:
+## Epics:
 User Profile and Personalization
 a. User Story: As a user, I want to create and edit my profile so I can manage my personal information.
 b. User Story: As a user, I want to set my learning preferences and goals so the platform can recommend relevant content.
